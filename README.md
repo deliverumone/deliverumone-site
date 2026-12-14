@@ -4,9 +4,11 @@ Minimal static website for [deliverumone.com](https://deliverumone.com).
 
 ## Positioning
 
-**We turn complex initiatives into delivered outcomes.**
+**Transforming execution.**
 
-Deliverum One takes clear ownership of execution and helps teams work together to get important work delivered.
+Deliverum One is a boutique consultancy helping organizations transform how they manage projects and deliver change in the age of AI. We design systems of execution, lead their implementation and take responsibility for agreed outcomes.
+
+Systems of Execution is our methodological differentiator. We start with execution problems, redesign the system and introduce intelligence where it creates measurable value. Designed with you. Delivered alongside you.
 
 The website is intentionally minimal: one hero message, one supporting sentence, and direct contact details.
 
@@ -15,6 +17,9 @@ The website is intentionally minimal: one hero message, one supporting sentence,
 ```text
 index.html   # Production homepage
 README.md    # Repository documentation
+privacy/index.html  # Privacy notice
+robots.txt   # Crawler directives
+sitemap.xml  # Sitemap
 ```
 
 There is no framework, package manager, build step, or dependency stack. The site is a single static HTML file.
